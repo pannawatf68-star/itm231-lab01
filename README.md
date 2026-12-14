@@ -133,16 +133,18 @@
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
 - **ลิงก์ Repository:** <https://github.com/pannawatf68-star/itm231-lab01>
-- **จำนวน commit:** 8 ครั้ง
+- **จำนวน commit:** 10 ครั้ง
 
 ผลจาก `git log --oneline`: 
 
-```0910054 (HEAD -> main, origin/main, origin/HEAD) test commit 1
+```688ff24 (HEAD -> main, origin/main, origin/HEAD) ข้อ 4 และ 5 และ sho.php / ภาพ พร้อมส่ง
+569e42b ข้อ 2 และ 4
+0910054 test commit 1
 5556a39 ข้อ3
 e4de27a แก้ภาพ
 72e2a7a 2.1 กับ 2.2
 5ef83af 1.2 ถึง 1.4
-24a2e15 kuy (ขอโทษที่ใช้คำนี้ครับผมเทสและสงสัยว่าอันนี้คืออะไรเลยสุ่มคำ)
+24a2e15 kuy
 f7ac6b7 ทำ1.1แล้ว
 e293727 เตรียมไฟล์งานบทที่1
 ``` 
